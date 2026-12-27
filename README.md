@@ -42,7 +42,20 @@ java Main
 
 Example Input
 
-(A&B)|!C
+Enter the expression >>> (A&B)|!C
+
+A   B   C   |   F
+-----------------
+0   0   0   |   1
+0   0   1   |   0
+0   1   0   |   1
+0   1   1   |   0
+1   0   0   |   1
+1   0   1   |   0
+1   1   0   |   1
+1   1   1   |   1
+
+Result >>> Contingent
 
 The program evaluates the expression for all possible combinations of A, B, and C and displays the truth table along with the final classification.
 
